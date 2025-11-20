@@ -1,0 +1,8 @@
+.dashboard-wrapper { background: #0f1010; min-height: 100vh; color: #e6efe6; }
+.card.bg-dark { background: #d8ebe2 !important; border-radius: 18px; border: 1px solid rgba(120,180,120,0.08); }
+.mini-card-icon { font-size: 1.8rem; background: rgba(40,120,60,0.12); width:46px; height:46px; border-radius:10px; display:flex; align-items:center; justify-content:center; }
+.hamburger { font-size:1.4rem; opacity:0.8; }
+.text-success { color: #65d06a !important; }
+.btn-success { background-color: #2f8a45; border-color: #2f8a45; }
+.btn-success:hover { background-color:#256e38; }
+@media (max-width:767px){ .dashboard-wrapper{padding:18px} }
